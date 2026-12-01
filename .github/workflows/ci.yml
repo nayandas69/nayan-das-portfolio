@@ -43,7 +43,7 @@ jobs:
 
       # ---- pnpm ----
       - name: Install pnpm
-        uses: pnpm/action-setup@v6.1.0
+        uses: pnpm/action-setup@v6.1.1
 
       # ---- Node ----
       - name: Setup Node ${{ matrix.node-version }}
