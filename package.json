@@ -45,7 +45,7 @@
     "happy-dom": "^21.0.4",
     "hast-util-to-string": "^3.0.1",
     "mdast-util-to-string": "^4.0.0",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.1",
     "rehype-slug": "^6.0.0",
     "remark-gfm": "^4.0.1",
     "sass-embedded": "^1.107.0",
