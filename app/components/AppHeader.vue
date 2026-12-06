@@ -59,7 +59,7 @@
     },
     {
       label: 'discord',
-      url: 'https://discord.gg/u9XfHZN8K9',
+      url: 'https://discord.gg/vdrsfxbEky',
       icon: IconDiscord,
     },
     {
