@@ -41,7 +41,7 @@
             Join my Discord server to chat about code, get help with projects, or just hangout with
             other creators.
           </p>
-          <a href="https://discord.gg/u9XfHZN8K9" target="_blank" class="cta-button discord-btn">
+          <a href="https://discord.gg/vdrsfxbEky" target="_blank" class="cta-button discord-btn">
             Join Server
             <svg
               width="18"
