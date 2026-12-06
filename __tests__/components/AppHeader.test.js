@@ -50,7 +50,7 @@ describe('AppHeader', () => {
 
     expect(hrefs).toContain('https://github.com/nayandas69');
     expect(hrefs).toContain('https://x.com/nayandas69');
-    expect(hrefs).toContain('https://discord.gg/u9XfHZN8K9');
+    expect(hrefs).toContain('https://discord.gg/vdrsfxbEky');
     expect(hrefs).toContain('mailto:nayanchandradas@hotmail.com');
   });
 
